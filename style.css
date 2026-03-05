@@ -1,0 +1,43 @@
+/* Glassmorphism Core */
+.glass {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* আলট্রা গ্লো ইফেক্ট - যা ল্যাপটপ এবং মোবাইল দুই জায়গাতেই কাজ করবে */
+.nav-link-emerald:hover, .nav-link-emerald:active {
+    color: #10b981 !important;
+    filter: drop-shadow(0 0 12px rgba(16, 185, 129, 0.9));
+}
+
+.nav-link-blue:hover, .nav-link-blue:active {
+    color: #3b82f6 !important;
+    filter: drop-shadow(0 0 12px rgba(59, 130, 246, 0.9));
+}
+
+.nav-link-violet:hover, .nav-link-violet:active {
+    color: #8b5cf6 !important;
+    filter: drop-shadow(0 0 12px rgba(139, 92, 246, 0.9));
+}
+
+.nav-link-orange:hover, .nav-link-orange:active {
+    color: #f59e0b !important;
+    filter: drop-shadow(0 0 12px rgba(245, 158, 11, 0.9));
+}
+
+/* বাটন গ্লো */
+.glow-button {
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.4);
+    transition: all 0.3s ease-in-out;
+}
+
+.glow-button:hover, .glow-button:active {
+    box-shadow: 0 0 40px rgba(59, 130, 246, 0.8);
+    transform: translateY(-3px);
+}
+
+html {
+    scroll-behavior: smooth;
+}

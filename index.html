@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Tech | Premium Gadgets</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#0f172a] text-white overflow-x-hidden">
+
+    <nav class="fixed w-full z-50 glass py-4 px-6 lg:px-20 flex justify-between items-center">
+        <div class="text-2xl font-bold text-blue-500 tracking-tighter">LUMINA</div>
+        
+        <div class="hidden md:flex space-x-8 font-bold">
+            <a href="#" class="nav-link-emerald transition-all duration-300">Home</a>
+            <a href="#features" class="nav-link-blue transition-all duration-300">Features</a>
+            <a href="#pricing" class="nav-link-violet transition-all duration-300">Pricing</a>
+            <a href="#contact" class="nav-link-orange transition-all duration-300">Contact</a>
+        </div>
+
+        <div class="flex items-center space-x-4">
+            <button class="glow-button bg-blue-600 px-5 py-2 rounded-full font-medium hover:bg-blue-700 transition hidden sm:block">Buy Now</button>
+            
+            <button id="mobile-menu-button" class="md:hidden text-white focus:outline-none">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-[#0f172a]/98 backdrop-blur-xl flex-col items-center py-10 space-y-6 md:hidden border-b border-white/10 shadow-2xl">
+            <a href="#" class="mobile-link nav-link-emerald text-xl font-bold">Home</a>
+            <a href="#features" class="mobile-link nav-link-blue text-xl font-bold">Features</a>
+            <a href="#pricing" class="mobile-link nav-link-violet text-xl font-bold">Pricing</a>
+            <a href="#contact" class="mobile-link nav-link-orange text-xl font-bold">Contact</a>
+            <button class="bg-blue-600 px-10 py-3 rounded-full font-bold shadow-[0_0_20px_rgba(37,99,235,0.5)]">Buy Now</button>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex items-center bg-gradient-to-br from-[#0f172a] via-[#1e293b] to-[#334155] px-6 lg:px-20 pt-20">
+        <div class="container mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6" data-aos="fade-right">
+                <h1 class="text-5xl lg:text-7xl font-bold leading-tight">
+                    Next-Gen <span class="text-blue-500">Smart Gadgets</span>
+                </h1>
+                <p class="text-gray-400 text-lg">Experience high-performance technology with our new Lumina Smart Series.</p>
+                <button class="glow-button bg-blue-600 px-8 py-4 rounded-full font-bold text-lg">Discover More</button>
+            </div>
+            
+            <div class="relative flex items-center justify-center" data-aos="fade-left">
+                <div class="absolute w-72 h-72 bg-blue-500/20 rounded-full blur-[100px]"></div>
+                <img src="pic.jpg" alt="Smart Watch" class="relative z-10 w-full max-w-sm md:max-w-md drop-shadow-2xl transform hover:scale-105 transition duration-500">
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="py-20 px-6 lg:px-20">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="glass p-8 rounded-2xl hover:bg-white/10 transition group" data-aos="zoom-in">
+                <div class="text-3xl mb-4 group-hover:scale-125 transition-transform">🚀</div>
+                <h3 class="text-xl font-bold mb-2">Ultra Fast</h3>
+                <p class="text-gray-400">Processed by AI-driven chips for maximum speed.</p>
+            </div>
+            <div class="glass p-8 rounded-2xl hover:bg-white/10 border-blue-500/30 transition group" data-aos="zoom-in" data-aos-delay="200">
+                <div class="text-3xl mb-4 group-hover:scale-125 transition-transform">🔋</div>
+                <h3 class="text-xl font-bold mb-2">Long Battery</h3>
+                <p class="text-gray-400">Up to 48 hours of heavy usage on a single charge.</p>
+            </div>
+            <div class="glass p-8 rounded-2xl hover:bg-white/10 transition group" data-aos="zoom-in" data-aos-delay="400">
+                <div class="text-3xl mb-4 group-hover:scale-125 transition-transform">🛡️</div>
+                <h3 class="text-xl font-bold mb-2">Secure Sync</h3>
+                <p class="text-gray-400">End-to-end encryption for all your personal data.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="py-20 px-6 lg:px-20 bg-[#0f172a]">
+        <div class="container mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-12" data-aos="fade-up">Simple Pricing</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+                
+                <div class="glass p-8 rounded-3xl border border-emerald-500/20 hover:border-emerald-500/60 transition-all duration-500 group" data-aos="fade-up">
+                    <h3 class="text-lg font-medium mb-4 text-emerald-400">Starter</h3>
+                    <div class="text-4xl font-bold mb-6">$99</div>
+                    <ul class="text-gray-400 space-y-3 mb-8 text-sm text-left">
+                        <li>✓ 1 Smart Device</li>
+                        <li>✓ Standard Support</li>
+                    </ul>
+                    <button class="w-full py-3 rounded-xl border border-emerald-500 text-emerald-500 group-hover:bg-emerald-500 group-hover:text-white transition-all duration-300 font-bold shadow-lg shadow-emerald-500/10">Choose Starter</button>
+                </div>
+
+                <div class="glass p-8 rounded-3xl border-2 border-blue-500 bg-blue-500/5 scale-105 relative shadow-2xl shadow-blue-500/20" data-aos="fade-up" data-aos-delay="200">
+                    <span class="absolute -top-4 left-1/2 -translate-x-1/2 bg-blue-500 text-white px-4 py-1 rounded-full text-xs font-bold shadow-lg">BEST VALUE</span>
+                    <h3 class="text-lg font-medium mb-4 text-blue-400">Professional</h3>
+                    <div class="text-4xl font-bold mb-6">$199</div>
+                    <ul class="text-gray-400 space-y-3 mb-8 text-sm text-left">
+                        <li>✓ 3 Smart Devices</li>
+                        <li>✓ Priority AI Support</li>
+                        <li>✓ 2 Year Warranty</li>
+                    </ul>
+                    <button class="w-full py-3 rounded-xl bg-blue-600 text-white font-bold hover:bg-blue-400 hover:shadow-blue-500/50 shadow-lg transition-all duration-300">Buy Pro Now</button>
+                </div>
+
+                <div class="glass p-8 rounded-3xl border border-violet-500/20 hover:border-violet-500/60 transition-all duration-500 group" data-aos="fade-up" data-aos-delay="400">
+                    <h3 class="text-lg font-medium mb-4 text-violet-400">Ultimate</h3>
+                    <div class="text-4xl font-bold mb-6">$399</div>
+                    <ul class="text-gray-400 space-y-3 mb-8 text-sm text-left">
+                        <li>✓ Unlimited Devices</li>
+                        <li>✓ 24/7 VIP Support</li>
+                    </ul>
+                    <button class="w-full py-3 rounded-xl border border-violet-500 text-violet-500 group-hover:bg-violet-500 group-hover:text-white transition-all duration-300 font-bold shadow-lg shadow-violet-500/10">Get Ultimate</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-slate-900 px-6">
+        <div class="max-w-lg mx-auto glass p-8 rounded-2xl" data-aos="fade-up">
+            <h2 class="text-2xl font-bold mb-6 text-center">Contact Us</h2>
+            <form id="contactForm" class="space-y-4">
+                <input type="text" id="name" placeholder="Name" class="w-full p-3 bg-white/5 border border-white/10 rounded-lg focus:outline-none focus:border-blue-500 text-white" required>
+                <input type="email" id="email" placeholder="Email" class="w-full p-3 bg-white/5 border border-white/10 rounded-lg focus:outline-none focus:border-blue-500 text-white" required>
+                <textarea id="message" rows="4" placeholder="Message" class="w-full p-3 bg-white/5 border border-white/10 rounded-lg focus:outline-none focus:border-blue-500 text-white" required></textarea>
+                <button type="submit" class="w-full bg-gradient-to-r from-orange-500 to-amber-600 py-3 rounded-lg font-bold hover:from-amber-500 hover:to-orange-600 hover:shadow-[0_0_30px_rgba(245,158,11,0.6)] transition-all duration-300 transform hover:-translate-y-1 text-white shadow-lg">
+                    Send Message
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center border-t border-white/5 text-gray-500 text-sm">
+        <p>&copy; 2026 Lumina Tech. All rights reserved.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+        });
+    </script>
+    <script type="module" src="app.js"></script>
+</body>
+</html>
